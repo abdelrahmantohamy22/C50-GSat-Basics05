@@ -16,7 +16,7 @@ namespace C50_GSat_Basics05
         }
         #endregion
         #region enum Genre
-        public enum Genre
+        public enum Genre:int
         {
             Science,
             NonFiction,
@@ -52,7 +52,15 @@ namespace C50_GSat_Basics05
             Console.WriteLine(Book.property);
             #endregion
 
+            #region Question 5
+            //    Using the Genre enum above, print the underlying int value of
+            //Genre.Fiction, Genre.NonFiction, and Genre.Science by casting each to int.
+            Console.WriteLine((int)Genre.Science);
+            Console.WriteLine((int)Genre.NonFiction);
+            Console.WriteLine((int)Genre.Fiction);
+            #endregion
+
 
         }
-    }
+}
 }
