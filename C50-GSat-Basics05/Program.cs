@@ -5,6 +5,7 @@ namespace C50_GSat_Basics05
 {
     internal class Program
     {
+        #region class book 
         public class book
         {
             private string password = "secret";
@@ -12,6 +13,8 @@ namespace C50_GSat_Basics05
             public string Title;
 
         }
+        #endregion
+        
         static void Main(string[] args)
         {
             #region Question 1
