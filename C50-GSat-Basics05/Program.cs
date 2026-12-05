@@ -15,14 +15,14 @@ namespace C50_GSat_Basics05
 
         }
         #endregion
-
-       public enum Genre
+        #region enum Genre
+        public enum Genre
         {
             Science,
             NonFiction,
             Fiction,
         }
-
+        #endregion
 
         static void Main(string[] args)
         {
