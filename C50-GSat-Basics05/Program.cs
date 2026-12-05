@@ -9,6 +9,7 @@ namespace C50_GSat_Basics05
         {
             private string password = "secret";
             internal int copiesInStock = 5;
+            public string Title;
 
         }
         static void Main(string[] args)
@@ -26,6 +27,11 @@ namespace C50_GSat_Basics05
             //Why?
             Console.WriteLine(Book.copiesInStock);
 
+            #endregion
+
+            #region Question 3
+            //Add a public string Title; field to Book.Set it and print it from Main.
+            Console.WriteLine(Book.Title);
             #endregion
 
 
