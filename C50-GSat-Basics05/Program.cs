@@ -60,7 +60,12 @@ namespace C50_GSat_Basics05
             Console.WriteLine((int)Genre.Fiction);
             #endregion
 
-
+            #region Question 6
+            //Given int genreNumber = 1;, cast it into a Genre value and print the result.
+            int genreNumber = 1;
+            genreNumber = (int)Genre.NonFiction;
+            Console.WriteLine(genreNumber);
+            #endregion
         }
-}
+    }
 }
