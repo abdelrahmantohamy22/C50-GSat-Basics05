@@ -1,5 +1,6 @@
 ﻿using System.Drawing;
 using static C50_GSat_Basics05.Program;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace C50_GSat_Basics05
 {
@@ -66,6 +67,12 @@ namespace C50_GSat_Basics05
             genreNumber = (int)Genre.NonFiction;
             Console.WriteLine(genreNumber);
             #endregion
+
+            #region Question 7
+            //Given Genre genre = Genre.Fiction;, convert it into a string using ToString() and print it.
+            Console.WriteLine(Genre.Fiction.ToString());
+            #endregion
+
         }
     }
 }
