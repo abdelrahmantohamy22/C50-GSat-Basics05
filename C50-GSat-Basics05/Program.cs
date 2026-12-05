@@ -11,10 +11,19 @@ namespace C50_GSat_Basics05
             private string password = "secret";
             internal int copiesInStock = 5;
             public string Title;
+            public Genre property;
 
         }
         #endregion
-        
+
+       public enum Genre
+        {
+            Science,
+            NonFiction,
+            Fiction,
+        }
+
+
         static void Main(string[] args)
         {
             #region Question 1
@@ -35,6 +44,12 @@ namespace C50_GSat_Basics05
             #region Question 3
             //Add a public string Title; field to Book.Set it and print it from Main.
             Console.WriteLine(Book.Title);
+            #endregion
+
+            #region Question 4
+                    //Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book,
+                    //    assign it Genre.Science, and print it.
+            Console.WriteLine(Book.property);
             #endregion
 
 
