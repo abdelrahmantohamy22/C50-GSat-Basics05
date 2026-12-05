@@ -82,6 +82,20 @@ namespace C50_GSat_Basics05
 
             #endregion
 
+            #region Question 9 
+            //Given string genreText = "Mystery"; (not a valid Genre value), use Enum.TryParse() to
+            //attempt the conversion. Print "Unknown genre" if it fails.
+            string genreTeXt = "Mystery";
+            if (Enum.TryParse(typeof(Genre), genreText, out object result))
+            {
+                Console.WriteLine(result);
+            }
+            else
+            {
+                Console.WriteLine("Unknown genre");
+            }
+            #endregion
+
         }
     }
 }
